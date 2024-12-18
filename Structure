@@ -1,0 +1,55 @@
+/NFTMarketplace
+│
+├── /backend
+│   ├── /contracts
+│   │   ├── FleetManagement.sol
+│   │   ├── VehicleContract.sol
+│   │   ├── DriverContract.sol
+│   │   ├── TripContract.sol
+│   │   ├── PaymentContract.sol
+│   │   ├── RewardToken.sol
+│   │   ├── DataTransparency.sol
+│   │   ├── ResearchAndDevelopment.sol
+│   │   ├── GovernanceAndRegulation.sol
+│   │   └── MaintenanceRecord.sol
+│   ├── /scripts
+│   │   ├── deploy.js
+│   │   ├── verify.js
+│   │   └── interactions.js
+│   └── /migrations
+│       ├── 1_deploy_contracts.js
+│       └── 2_setup_contracts.js
+│
+├── /frontend
+│   ├── /public
+│   │   └── index.html
+│   ├── /src
+│   │   ├── /assets
+│   │   │   └── images/
+│   │   ├── /components
+│   │   │   ├── Navbar.js
+│   │   │   ├── Dashboard.js
+│   │   │   ├── CreateTrip.js
+│   │   │   ├── TripList.js
+│   │   │   ├── PaymentForm.js
+│   │   │   └── Footer.js
+│   │   ├── /context
+│   │   │   └── Web3Context.js
+│   │   ├── /contracts
+│   │   │   ├── contractUtils.js
+│   │   │   ├── TripContract.js
+│   │   │   ├── VehicleContract.js
+│   │   │   └── PaymentContract.js
+│   │   ├── /styles
+│   │   │   ├── App.css
+│   │   │   └── GlobalStyles.css
+│   │   ├── App.js
+│   │   ├── index.js
+│   │   ├── Web3Provider.js
+│   │   └── setupTests.js
+│   └── package.json
+│
+├── /config
+│   └── config.js
+│
+└── README.md
